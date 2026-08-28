@@ -1,0 +1,20 @@
+# Ignore user-generated scan reports
+reports/*.json
+reports/*.csv
+reports/LOCAL_SECURITY_REPORT.md
+!reports/.gitkeep
+!reports/SAMPLE_REPORT.md
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
